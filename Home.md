@@ -55,6 +55,6 @@ nrm queue is running in this example.
 3. Add *JSON* files inside the data/ directory
 
 
-More
-- DB Design
-- API Doc
+# More
+- [DB Design](https://github.com/core-stack-org/core-stack-backend/wiki/DB-Design) 
+- [API Doc](https://github.com/core-stack-org/core-stack-backend/wiki/Project-API-Doc)
